@@ -66,7 +66,7 @@ Mac의 경우 특이한 사항은 없다.
 
 ### Window
 
-[윈도우 설치](https://github.com/elfinlas/SML/wiki/윈도우-설치-(Install-4-Window))
+[윈도우 설치 안내](https://github.com/elfinlas/SML/wiki/윈도우-설치-(Install-4-Window))
 
 <br>
 
